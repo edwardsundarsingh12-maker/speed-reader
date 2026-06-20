@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>What's New — Speed Reader</title>
+<meta name="description" content="Release notes and changelog for Speed Reader — new drills, improvements and fixes." />
+<meta name="theme-color" content="#0b0814" />
+<link rel="icon" type="image/png" href="assets/icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="container">
+    <a class="brand" href="index.html"><img src="assets/icon.png" alt="Speed Reader app icon" /><span>Speed&nbsp;Reader</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="index.html#features">Features</a>
+      <a href="index.html#workflow">Workflow</a>
+      <a href="index.html#screenshots">Screenshots</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="whats-new.html" aria-current="page">What's New</a>
+    </nav>
+    <div class="nav-right">
+      <a class="btn btn-primary btn-desktop" href="https://play.google.com/store/apps/details?id=com.speedreader.trainer" target="_blank" rel="noopener">Download</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Changelog</span>
+    <h1>What's <span class="grad-text">New</span></h1>
+    <p>Every release that's shaped your reading gym. New drills, smoother training, fewer rough edges.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:10px;">
+  <div class="container">
+    <div class="changelog-search">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      <input type="search" id="changelogSearch" placeholder="Search releases (e.g. bionic, schulte, fix)…" aria-label="Search the changelog" />
+    </div>
+
+    <div class="timeline">
+      <article class="release feature">
+        <div class="release-head">
+          <span class="ver">v1.3.0</span><span class="tag new">New</span><span class="date">June 2026</span>
+        </div>
+        <div class="release-card">
+          <ul>
+            <li><strong>My Texts everywhere:</strong> add your own articles and study notes, then run any drill — RSVP, Chunking, Bionic, Peripheral — directly on them.</li>
+            <li><strong>Bionic Reading controls:</strong> fine-tune prefix strength, suffix visibility, words per screen and pace, with a live preview.</li>
+            <li>New consistency heatmap on the Progress screen to keep your daily streak visible.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="release">
+        <div class="release-head">
+          <span class="ver">v1.2.0</span><span class="tag improved">Improved</span><span class="date">May 2026</span>
+        </div>
+        <div class="release-card">
+          <ul>
+            <li><strong>Schulte Tables</strong> now support 4×4, 5×5 and 6×6 grids to push your peripheral span further.</li>
+            <li>Reading passages are sourced from a larger public-domain library, with an offline fallback so drills always have text.</li>
+            <li>Faster, smoother RSVP flashing on lower-end devices.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="release feature">
+        <div class="release-head">
+          <span class="ver">v1.1.0</span><span class="tag new">New</span><span class="date">April 2026</span>
+        </div>
+        <div class="release-card">
+          <ul>
+            <li><strong>Progress dashboard:</strong> speed-over-time chart and 7-day screen-time view.</li>
+            <li>Daily goal with automatic “day complete” marking to build the habit.</li>
+            <li>Word Chunking drill added, with adjustable words-per-chunk.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="release">
+        <div class="release-head">
+          <span class="ver">v1.0.0</span><span class="tag new">New</span><span class="date">March 2026</span>
+        </div>
+        <div class="release-card">
+          <ul>
+            <li>First public release of Speed Reader 🎉</li>
+            <li>Guided 6-week program with weekly focus and target WPM.</li>
+            <li>Core drills: WPM Test, RSVP Flash, Peripheral Vision, Line of Sight and Eye Movement.</li>
+            <li>100% on-device — no account, no sign-up.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+
+    <p class="no-results" id="noResults">No releases match your search.</p>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="col-brand">
+        <a class="brand" href="index.html"><img src="assets/icon.png" alt="Speed Reader app icon" /><span>Speed&nbsp;Reader</span></a>
+        <p class="desc">Your personal reading gym — 8 science-backed drills to beat subvocalization and double your WPM.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="index.html#features">Features</a></li>
+          <li><a href="index.html#workflow">How it works</a></li>
+          <li><a href="index.html#screenshots">Screenshots</a></li>
+          <li><a href="whats-new.html">What's New</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal &amp; contact</h4>
+        <ul>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+          <li><a href="mailto:edwardsundarsingh12@gmail.com">edwardsundarsingh12@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Speed Reader. All rights reserved.</span>
+      <span>Made for focused readers · Android</span>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
